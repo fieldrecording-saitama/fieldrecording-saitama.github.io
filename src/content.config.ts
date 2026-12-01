@@ -48,7 +48,10 @@ const events = defineCollection({
     /** 年間スケジュールに出す補足行 */
     timelineDetails: z.array(z.string()).default([]),
     performers: z.array(performer).default([]),
+    /** OGP・JSON-LD に使う画像（1200×630 の JPEG を推奨） */
     image: z.string().optional(),
+    /** 詳細ページ冒頭に表示するフライヤー・カバー画像（WebP） */
+    cover: z.object({ src: z.string(), alt: z.string() }).optional(),
     ticketUrl: z.url().optional(),
     /** ポスター風の見出しブロック */
     poster: z
