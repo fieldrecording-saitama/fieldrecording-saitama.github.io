@@ -85,4 +85,4 @@ performers:
   </div>
 </div>
 
-<p class="event-credit-text">主催：フィールドレコーディングクラブさいたま（FRCS）<br>協力：松本美枝子（写真家）<br>助成：アーツカウンシルさいたま 文化芸術都市創造助成事業</p>
+<p class="event-credit-text">主催：フィールドレコーディングクラブさいたま（FRCS）<br>協力：松本美枝子（写真家）</p>
