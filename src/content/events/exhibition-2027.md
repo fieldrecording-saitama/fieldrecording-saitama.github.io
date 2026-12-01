@@ -2,8 +2,9 @@
 title: 成果展示発表会
 shortTitle: 成果展示発表会
 kicker: Exhibition
-startDate: 2027-02-01T00:00:00+09:00
-dateLabel: 2027年2月開催予定
+startDate: 2027-02-26T00:00:00+09:00
+endDate: 2027-02-28T00:00:00+09:00
+dateLabel: 2027年2月26日（金）〜28日（日）開催予定
 status: upcoming
 summary: 録音した音、テキスト、地図、写真、オブジェクトなどを組み合わせ、さいたまの音風景を紹介します。
 ---

@@ -17,7 +17,6 @@ address:
 capacity: 14
 fee: "A: 6,500円、B: 5,000円、C: 3,500円、D（中学生以下限定）: 2,000円"
 image: https://cdn.peatix.com/event/5117510/cover-CebE30B6mHNbkqeXjr9I094p4DOzKdAd.png
-featured: true
 facts:
   - term: 日時
     detail: 2026年9月5日（土）・6日（日）の2日間 16:00〜20:00（開催終了）

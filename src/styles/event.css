@@ -113,6 +113,14 @@
   letter-spacing: 0.04em;
 }
 
+.event-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 22px 0 8px;
+  border: 1px solid var(--line);
+}
+
 .artist-profile {
   display: grid;
   grid-template-columns: minmax(220px, 0.42fr) minmax(0, 1fr);

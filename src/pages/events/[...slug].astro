@@ -72,6 +72,12 @@ const finished = data.status === "finished" || data.status === "closed";
         <p class="section-kicker">{data.kicker ?? "Event"}</p>
         <h2 id="event-title" class="workshop-heading">{data.shortTitle ?? data.title}</h2>
 
+        {
+          data.cover && (
+            <img class="event-cover" src={withBase(data.cover.src)} alt={data.cover.alt} width="1840" height="900" />
+          )
+        }
+
         {data.poster && <EventPoster poster={data.poster} />}
 
         {data.lead && <p class="event-lead">{data.lead}</p>}
