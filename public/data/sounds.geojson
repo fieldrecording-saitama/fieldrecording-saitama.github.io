@@ -4,6 +4,498 @@
     {
       "type": "Feature",
       "properties": {
+        "id": "omiya-heiwadori-to-kadomachi-20260906-oto",
+        "title": "雨の平和通り商店街から大宮門街へ",
+        "place": "大宮駅東口 平和通り商店街〜大宮門街",
+        "displayName": "Heiwa-dori to Omiya Kadomachi",
+        "description": "雨の夕暮れ、大宮駅東口の平和通り商店街を歩き、再開発ビル大宮門街（カドマチ）まで録り進めた音です。アーケードを打つ雨、濡れた路面を行く足音、店先のざわめきが、古い商店街から新しい駅前へと移り変わります。",
+        "note": "録音日時: 2026-09-06 夕暮れ・雨 / 録音: oto / 機材: Zoom M3 / 9/5-6開催のフィールドレコーディングワークショップ参加者による録音。各自が録音場所と対象を決め、録音の最初と最後に場所・時間・聞こえた音・感じたことを声で記録しています。 / リライト注: SoundCloudの「カドマチ」は大宮駅東口の複合施設「大宮門街」として整理。歩きながらの録音のため、座標は平和通りと大宮門街の間に置いた概略です。 / SoundCloud ID: 2450426193 / Duration: 10:16 / Original title: 大宮駅東口平和通り商店街～カドマチまで FRCS-OTO",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮駅東口",
+          "平和通り",
+          "大宮門街",
+          "rain",
+          "walk",
+          "workshop"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2450426193",
+        "photo": "https://i1.sndcdn.com/artworks-1vSyIVS7T7YV85un-nOzs4g-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6262,
+          35.9083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-ichiran-tobu-platform-20260906-oto",
+        "title": "一蘭前、東武線ホームの脇で",
+        "place": "ラーメン一蘭 大宮駅前店付近（東武線ホーム東側）",
+        "displayName": "Ichiran / Tobu Platform Side (oto)",
+        "description": "雨の夕暮れ、大宮駅東口のラーメン一蘭の前、東武線プラットフォームのすぐ東側で録音しました。発車ベルや構内放送、電車の出入りと、店の前を行き交う人の気配が雨音の中で重なります。",
+        "note": "録音日時: 2026-09-06 夕暮れ・雨 / 録音: oto / 機材: Zoom M3 / 9/5-6開催のフィールドレコーディングワークショップ参加者による録音。各自が録音場所と対象を決め、録音の最初と最後に場所・時間・聞こえた音・感じたことを声で記録しています。 / リライト注: 同じ地点を別の参加者も録音しています（FRCS-YK）。座標はOSMの一蘭 大宮駅前店を基準にした概略です。 / SoundCloud ID: 2450426181 / Duration: 11:29 / Original title: ラーメン『一蘭』・大宮駅東武線プラットフォーム脇 FRCS-OTO",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮駅東口",
+          "東武線",
+          "train",
+          "rain",
+          "workshop"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2450426181",
+        "photo": "https://i1.sndcdn.com/artworks-1vSyIVS7T7YV85un-nOzs4g-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6244,
+          35.90817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-ichiran-tobu-platform-20260906-yk",
+        "title": "一蘭前、東武線ホームの脇で（もうひとつの耳）",
+        "place": "ラーメン一蘭 大宮駅前店付近（東武線ホーム脇）",
+        "displayName": "Ichiran / Tobu Platform Side (YK)",
+        "description": "同じ雨の夕暮れ、同じ一蘭前・東武線ホーム脇を別の参加者が録音したトラックです。マイクの向きや立ち位置、録り始めるタイミングの違いで、同じ場所の音がどう変わって聞こえるかを聴き比べられます。",
+        "note": "録音日時: 2026-09-06 夕暮れ・雨 / 録音: yagasaki kenji / 機材: Zoom M3 / 9/5-6開催のフィールドレコーディングワークショップ参加者による録音。各自が録音場所と対象を決め、録音の最初と最後に場所・時間・聞こえた音・感じたことを声で記録しています。 / リライト注: FRCS-OTOの録音と同じ地点のため、地図上で重ならないよう座標を少しずらしています。 / SoundCloud ID: 2450426190 / Duration: 7:01 / Original title: ラーメン『一蘭』・大宮駅東武線プラットフォーム脇 FRCS-YK",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮駅東口",
+          "東武線",
+          "train",
+          "rain",
+          "workshop"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2450426190",
+        "photo": "https://i1.sndcdn.com/artworks-1vSyIVS7T7YV85un-nOzs4g-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6243,
+          35.90808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-kitaginza-heiwadori-20260906-ttm",
+        "title": "北銀座から平和通りへ、雨の夕暮れ",
+        "place": "大宮駅東口 北銀座エリア・平和通り商店街",
+        "displayName": "Kita-Ginza / Heiwa-dori",
+        "description": "大宮駅東口の北側、飲食店が並ぶ北銀座エリアから平和通り商店街にかけての雨の夕暮れです。呼び込みや話し声、傘に落ちる雨、細い路地に響く足音が、東口の繁華街の密度を伝えます。",
+        "note": "録音日時: 2026-09-06 夕暮れ・雨 / 録音: tsutsumi naoto / 機材: Zoom M3 / 9/5-6開催のフィールドレコーディングワークショップ参加者による録音。各自が録音場所と対象を決め、録音の最初と最後に場所・時間・聞こえた音・感じたことを声で記録しています。 / リライト注: 北銀座・平和通りは公開地図で正確な範囲を確認できなかったため、宮町一丁目〜三丁目付近の概略座標です。 / SoundCloud ID: 2450426211 / Duration: 9:38 / Original title: 大宮駅東口北銀座エリア・平和通り商店街-FRCS-TTM",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮駅東口",
+          "北銀座",
+          "平和通り",
+          "rain",
+          "workshop"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2450426211",
+        "photo": "https://i1.sndcdn.com/artworks-1vSyIVS7T7YV85un-nOzs4g-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6242,
+          35.9095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-east-underpass-20260906-ia",
+        "title": "大宮駅東口の地下道と駅前通り",
+        "place": "大宮駅東口 地下道・駅前通り",
+        "displayName": "Omiya East Underpass",
+        "description": "雨の夕暮れ、大宮駅東口の地下道と駅前通りで録音しました。地下道にこもる足音や話し声の反響と、地上に出たときの雨音や車の音との対比から、駅前の上下に重なる音の層が聞こえてきます。",
+        "note": "録音日時: 2026-09-06 夕暮れ・雨 / 録音: ikegami ayano / 機材: Zoom M3 / 9/5-6開催のフィールドレコーディングワークショップ参加者による録音。各自が録音場所と対象を決め、録音の最初と最後に場所・時間・聞こえた音・感じたことを声で記録しています。 / リライト注: SoundCloudにアートワークが無いため、同じワークショップの他トラックのアートワークを写真に使っています。座標は大宮駅東口付近の概略です。 / SoundCloud ID: 2450888409 / Duration: 7:37 / Original title: 大宮駅東口地下道及び駅前通り-FRCS-IA",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮駅東口",
+          "underpass",
+          "rain",
+          "workshop"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2450888409",
+        "photo": "https://i1.sndcdn.com/artworks-1vSyIVS7T7YV85un-nOzs4g-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6247,
+          35.9062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-soundwalk-route-test-20260716",
+        "title": "大宮駅前から氷川参道へ、サウンドウォークの下見",
+        "place": "大宮駅前〜大宮ラクーン〜一番街〜一の宮通り〜氷川参道",
+        "displayName": "Soundwalk Route Test",
+        "description": "7月18日・19日のサウンドウォークに向けて、大宮駅前から大宮ラクーン、一番街、一の宮通りを抜けて氷川参道へ歩いたルート確認の録音です。駅前の雑踏が商店街を経て、参道の木立の静けさへ移っていく約45分の道のりです。",
+        "note": "録音日時: 2026-07-16 夕暮れ・晴れ / 録音: nukumori / minuma / 機材: Zoom H1n + Clippy EM / リライト注: ファイル名「SW DEMO 0716」から7月16日の下見録音と判断。歩きながらの録音のため、座標はルートの中ほどの一の宮通り付近に置いた概略です。 / SoundCloud ID: 2367059321 / Duration: 46:36 / Original title: 大宮駅前、ラクーン、一番街、一の宮通り、氷川参道へ（サウンドウォーク・ルート・テスト）",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "soundwalk",
+          "大宮駅",
+          "一番街",
+          "氷川参道",
+          "walk"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2367059321",
+        "photo": "https://i1.sndcdn.com/artworks-iHEjCkGlKztlbKCM-E1FZcA-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.629,
+          35.9097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-park-zoo-playground-20260718",
+        "title": "大宮公園 小動物園前の遊具広場",
+        "place": "大宮公園 小動物園前遊具広場",
+        "displayName": "Omiya Park Zoo Playground",
+        "description": "晴れた夕暮れ、大宮公園小動物園の前にある遊具広場で録音しました。遊ぶ子どもの声、木々のざわめき、園内から届く動物の気配が重なる、夏の公園の夕方の音風景です。",
+        "note": "録音日時: 2026-07-18 夕暮れ・晴れ / 録音: nukumori / minuma / 機材: Zoom H1n + Clippy EM / リライト注: ファイル名「20260718 omiyazoo park」から7月18日の録音と判断。座標はOSMの大宮公園小動物園の位置から少しずらした概略です。 / SoundCloud ID: 2367059318 / Duration: 12:48 / Original title: 大宮公園 小動物園前遊具広場",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮公園",
+          "zoo",
+          "playground",
+          "summer",
+          "dusk"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2367059318",
+        "photo": "https://i1.sndcdn.com/artworks-iHEjCkGlKztlbKCM-E1FZcA-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6318,
+          35.918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hikawa-shrine-tebanabachi-20260716",
+        "title": "武蔵一宮氷川神社の手花鉢",
+        "place": "武蔵一宮氷川神社 境内",
+        "displayName": "Hikawa Shrine / Tebanabachi",
+        "description": "武蔵一宮氷川神社の境内、手花鉢のそばで録った約2分の音です。鉢に落ちる水の音を中心に、参拝の人の足音や境内の木々の音が静かに広がります。",
+        "note": "録音日時: 2026-07-16 夕暮れ・晴れ（推定） / 録音: nukumori / minuma / 機材: Zoom H1n + Clippy EM / リライト注: 「手花鉢」はSoundCloudの表記のまま使っています。録音日はファイル番号の並びから7月16日の録音と推定。座標は氷川神社の位置をもとにした概略です。 / SoundCloud ID: 2367059315 / Duration: 2:01 / Original title: 武蔵一宮氷川神社 手花鉢",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "氷川神社",
+          "water",
+          "shrine",
+          "dusk"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2367059315",
+        "photo": "https://i1.sndcdn.com/artworks-iHEjCkGlKztlbKCM-E1FZcA-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6297,
+          35.916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-park-hikawa-north-crows-20260716",
+        "title": "夕暮れの大宮公園、カラスの声",
+        "place": "大宮公園（氷川神社本殿北側付近）",
+        "displayName": "Omiya Park / Crows at Dusk",
+        "description": "氷川神社の本殿北側から大宮公園の小動物園へ向かう道で、夕暮れの杜に響くカラスの声を録音しました。ねぐらへ戻る群れの鳴き交わしと、森の中にかすかに届く公園のBGMが重なります。",
+        "note": "録音日時: 2026-07-16 夕暮れ・晴れ（推定） / 録音: nukumori / minuma / 機材: Zoom H1n + Clippy EM / リライト注: SoundCloudの「杜、森、夕暮れ、カラス、BGM、氷川神社から小動物園へ向かう道程」をもとに整理。録音日はファイル番号の並びから推定。座標は概略です。 / SoundCloud ID: 2367059309 / Duration: 2:48 / Original title: 大宮公園（氷川神社本殿北側付近）夕暮れ、カラス",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "大宮公園",
+          "氷川神社",
+          "crows",
+          "forest",
+          "dusk"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2367059309",
+        "photo": "https://i1.sndcdn.com/artworks-iHEjCkGlKztlbKCM-E1FZcA-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6302,
+          35.9177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hikawa-shrine-senzasai-20260716",
+        "title": "氷川神社 本殿遷座祭「遷御の儀」",
+        "place": "武蔵一宮氷川神社 境内",
+        "displayName": "Hikawa Shrine / Honden Senzasai",
+        "description": "2026年7月16日、武蔵一宮氷川神社で行われた本殿遷座祭「遷御の儀」の夕暮れを境内で録音しました。本殿の改修を終えて御祭神を本殿へお戻しする祭儀で、張りつめた静けさと、その中に響く祭儀の音や人々の気配が残されています。",
+        "note": "録音日時: 2026-07-16 夕暮れ・晴れ / 録音: nukumori / minuma / 機材: Zoom H1n + Clippy EM / リライト注: SoundCloudの説明文に引用された氷川神社の「氷川風土記 第320回」をもとに、本殿遷座祭の概要を短く整理。座標は氷川神社の位置をもとにした概略です。 / SoundCloud ID: 2367059312 / Duration: 11:40 / Original title: 武蔵一宮氷川神社 第320回 氷川風土記「本殿遷座祭 遷御の儀」七月十六日",
+        "tags": [
+          "field-recording",
+          "soundscape",
+          "氷川神社",
+          "遷座祭",
+          "ritual",
+          "shrine",
+          "dusk"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2367059312",
+        "photo": "https://i1.sndcdn.com/artworks-iHEjCkGlKztlbKCM-E1FZcA-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6303,
+          35.9165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nanasato-station-three-sakura-20260405-nk",
+        "title": "七里駅の三本桜",
+        "place": "七里駅周辺",
+        "displayName": "Nanasato Three Sakura",
+        "description": "七里駅周辺にある三本の桜を対象にした春の録音です。駅前の交通、人の移動、桜の季節の空気感を、短いフィールドレコーディングとしてまとめています。",
+        "note": "録音日: 2026-04-05 / 録音者表記: NK / リライト注: SoundCloudの「七里駅の三本櫻」を一般表記の「三本桜」に整えました。固有地点としての三本桜は公式資料で確認できなかったため、七里駅座標を基準に概略配置しています。 / SoundCloud ID: 2301528182 / Duration: 2:18 / Original title: 七里駅の三本櫻（七里）20260405_NK",
+        "tags": [
+          "field-recording",
+          "七里駅",
+          "三本桜",
+          "sakura",
+          "spring",
+          "NK",
+          "station"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528182",
+        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6658159,
+          35.9363894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "daienji-shichiri-20260405-nk",
+        "title": "七里・大圓寺",
+        "place": "大圓寺（さいたま市見沼区風渡野）",
+        "displayName": "Daienji / Shichiri",
+        "description": "七里駅に近い見沼区風渡野の寺院、大圓寺での短い録音です。春の境内周辺にある静けさ、住宅地の気配、鳥や風の音を、まち歩きの一地点として切り取っています。",
+        "note": "録音日: 2026-04-05 / 録音者表記: NK / リライト注: SoundCloudの「大圓寺（七里）」を、OSMで確認できる見沼区風渡野の大圓寺として整理。寺名表記は「大圓寺」を採用し、読みは「だいえんじ」としました。 / SoundCloud ID: 2301528179 / Duration: 1:06 / Original title: 大圓寺（七里）20260405_NK",
+        "tags": [
+          "field-recording",
+          "大圓寺",
+          "七里",
+          "temple",
+          "spring",
+          "NK",
+          "Saitama"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528179",
+        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6659723,
+          35.9345845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "komitake-shrine-iwatsuki-20260426-fkd",
+        "title": "岩槻・小御嶽神社",
+        "place": "岩槻区内の小御嶽神社付近",
+        "displayName": "Komitake Shrine / Iwatsuki",
+        "description": "岩槻区内の小御嶽神社付近で録られた春の音風景として整理しました。木々や鳥の声、周辺の生活音が重なり、富士信仰に関わる小さな祈りの場をまち歩きの途中で記録しています。",
+        "note": "録音日: 2026-04-26 / 録音者表記: FKD / リライト注: SoundCloudの「小御嶽神社（岩槻）」を表示用に整理。単独施設としての外部確認が難しく、読みは富士山小御嶽神社の一般的な読みにならい「こみたけ」としました。座標は岩槻区内の概略です。 / SoundCloud ID: 2301528188 / Duration: 3:01 / Original title: 小御嶽神社（岩槻）20260426_FKD",
+        "tags": [
+          "field-recording",
+          "岩槻",
+          "小御嶽神社",
+          "shrine",
+          "spring",
+          "FKD",
+          "Saitama"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528188",
+        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.7036,
+          35.9562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hokosugi-bridge",
+        "title": "ほこすぎ橋",
+        "place": "さいたま新都心東西連絡路・ほこすぎ橋",
+        "displayName": "Hokosugi Bridge",
+        "description": "さいたま新都心の北側で、鉄道と道路をまたぐ歩行者用の橋「ほこすぎ橋」の音風景です。さいたまスーパーアリーナ方面と氷川参道方面を結ぶ歩行空間で、電車、車、人の移動が上下に重なります。",
+        "note": "リライト注: SoundCloudの「hokosugi bridge」「さいたま新都心、大宮区」を、橋の位置と役割が伝わる説明に整理。座標はOSMの「ほこすぎ橋」を参照しました。 / SoundCloud ID: 1846457223 / Duration: 12:46 / Original title: 100 Soundscape Saitama - hokosugi bridge さいたま音百景-ほこすぎ橋",
+        "tags": [
+          "soundscape",
+          "さいたま音百景",
+          "ほこすぎ橋",
+          "さいたま新都心",
+          "bridge",
+          "railway",
+          "urban"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/1846457223",
+        "photo": "https://i1.sndcdn.com/artworks-B6EpP1LgMlbSYsIy-Wu5A7w-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6316871,
+          35.8965675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kounuma-irrigation-canal-fountain",
+        "title": "鴻沼用水の噴水",
+        "place": "鴻沼用水・高沼用水路周辺",
+        "displayName": "Kounuma Canal Fountain",
+        "description": "さいたま市中心部を流れる鴻沼用水・高沼用水路の近くで、水の音に焦点を当てた録音です。かつて灌漑を担った用水が、都市化した市街地の中で親水空間や歴史の痕跡として残っています。",
+        "note": "リライト注: SoundCloudの「old kounuma irrigation canals」「鴻沼用水公園噴水」を、鴻沼用水・高沼用水路の歴史的文脈と水音の録音として整理。正式な噴水名と録音点は外部資料で十分に確認できなかったため、座標は概略です。 / SoundCloud ID: 1850598249 / Duration: 8:03 / Original title: 100 Soundscape Saitama - fountain at old kounuma irrigation canals さいたま音百景-鴻沼用水公園噴水",
+        "tags": [
+          "soundscape",
+          "さいたま音百景",
+          "鴻沼用水",
+          "water",
+          "canal",
+          "history",
+          "fountain"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/1850598249",
+        "photo": "https://i1.sndcdn.com/artworks-lZYGAwUczg9Yc8MD-lJgp6w-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6305,
+          35.8935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-station-mamenoki",
+        "title": "大宮駅「まめの木」",
+        "place": "大宮駅 東西連絡通路「行きかう・線」付近",
+        "displayName": "Mamenoki / Ikikau-sen",
+        "description": "大宮駅の待ち合わせ場所として知られる「まめの木」付近の録音です。正式名称は伊藤隆道によるモニュメント「行きかう・線」。東西連絡通路の中心で、足音、会話、案内放送、待ち合わせの気配が交差します。",
+        "note": "リライト注: SoundCloud本文の「まめの木」「行きかう・線」「伊藤隆道」「1985年9月制作」を、作品名・通称・設置文脈が伝わるよう再構成。読みは「いきかうせん」として整理。座標は大宮駅コンコースの概略です。 / SoundCloud ID: 1849108428 / Duration: 8:20 / Original title: 100 Soundscape Saitama- mamenoki a famous meeting spot さいたま音百景-まめの木",
+        "tags": [
+          "soundscape",
+          "さいたま音百景",
+          "大宮駅",
+          "まめの木",
+          "public-art",
+          "meeting",
+          "伊藤隆道"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/1849108428",
+        "photo": "https://i1.sndcdn.com/artworks-LnksIyAvyq43WAgq-uIBl3Q-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6239,
+          35.90635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "omiya-park-zoo-night",
+        "title": "夜の大宮公園小動物園",
+        "place": "大宮公園小動物園 閉園後の園外付近",
+        "displayName": "Omiya Park Zoo at Night",
+        "description": "大宮公園小動物園の閉園後、夜の公園側から聞こえる動物の声や周囲の街音を捉えた音風景です。昼間の賑わいとは違い、暗い公園の奥から届く鳴き声が都市の中の動物園の存在を際立たせます。",
+        "note": "リライト注: SoundCloudの「Omiya zoo at night」「closed gate at night」「roars of animals」を、閉園後の園外付近から聴いた夜の音風景として整理。大宮公園小動物園は埼玉県大宮公園内の施設として公式情報とOSMで確認しました。 / SoundCloud ID: 1850629794 / Duration: 12:36 / Original title: 100 Soundscape Saitama- Omiya zoo at night さいたま音百景 -夜の大宮公園小動物園",
+        "tags": [
+          "soundscape",
+          "さいたま音百景",
+          "大宮公園",
+          "zoo",
+          "night",
+          "animals",
+          "park"
+        ],
+        "soundcloudUrl": "https://api.soundcloud.com/tracks/1850629794",
+        "photo": "https://i1.sndcdn.com/artworks-gvAAxcB4MG74dW4S-FDl2IQ-large.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6324525,
+          35.9184862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "id": "omiya-station-east-old-nakasendo",
         "title": "大宮駅東口・旧中山道側を見下ろす",
         "place": "ルミネ大宮 屋上テラス付近",
@@ -114,209 +606,6 @@
         "coordinates": [
           139.6239,
           35.90635
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "omiya-park-zoo-night",
-        "title": "夜の大宮公園小動物園",
-        "place": "大宮公園小動物園 閉園後の園外付近",
-        "displayName": "Omiya Park Zoo at Night",
-        "description": "大宮公園小動物園の閉園後、夜の公園側から聞こえる動物の声や周囲の街音を捉えた音風景です。昼間の賑わいとは違い、暗い公園の奥から届く鳴き声が都市の中の動物園の存在を際立たせます。",
-        "note": "リライト注: SoundCloudの「Omiya zoo at night」「closed gate at night」「roars of animals」を、閉園後の園外付近から聴いた夜の音風景として整理。大宮公園小動物園は埼玉県大宮公園内の施設として公式情報とOSMで確認しました。 / SoundCloud ID: 1850629794 / Duration: 12:36 / Original title: 100 Soundscape Saitama- Omiya zoo at night さいたま音百景 -夜の大宮公園小動物園",
-        "tags": [
-          "soundscape",
-          "さいたま音百景",
-          "大宮公園",
-          "zoo",
-          "night",
-          "animals",
-          "park"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/1850629794",
-        "photo": "https://i1.sndcdn.com/artworks-gvAAxcB4MG74dW4S-FDl2IQ-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6324525,
-          35.9184862
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "omiya-station-mamenoki",
-        "title": "大宮駅「まめの木」",
-        "place": "大宮駅 東西連絡通路「行きかう・線」付近",
-        "displayName": "Mamenoki / Ikikau-sen",
-        "description": "大宮駅の待ち合わせ場所として知られる「まめの木」付近の録音です。正式名称は伊藤隆道によるモニュメント「行きかう・線」。東西連絡通路の中心で、足音、会話、案内放送、待ち合わせの気配が交差します。",
-        "note": "リライト注: SoundCloud本文の「まめの木」「行きかう・線」「伊藤隆道」「1985年9月制作」を、作品名・通称・設置文脈が伝わるよう再構成。読みは「いきかうせん」として整理。座標は大宮駅コンコースの概略です。 / SoundCloud ID: 1849108428 / Duration: 8:20 / Original title: 100 Soundscape Saitama- mamenoki a famous meeting spot さいたま音百景-まめの木",
-        "tags": [
-          "soundscape",
-          "さいたま音百景",
-          "大宮駅",
-          "まめの木",
-          "public-art",
-          "meeting",
-          "伊藤隆道"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/1849108428",
-        "photo": "https://i1.sndcdn.com/artworks-LnksIyAvyq43WAgq-uIBl3Q-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6239,
-          35.90635
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "kounuma-irrigation-canal-fountain",
-        "title": "鴻沼用水の噴水",
-        "place": "鴻沼用水・高沼用水路周辺",
-        "displayName": "Kounuma Canal Fountain",
-        "description": "さいたま市中心部を流れる鴻沼用水・高沼用水路の近くで、水の音に焦点を当てた録音です。かつて灌漑を担った用水が、都市化した市街地の中で親水空間や歴史の痕跡として残っています。",
-        "note": "リライト注: SoundCloudの「old kounuma irrigation canals」「鴻沼用水公園噴水」を、鴻沼用水・高沼用水路の歴史的文脈と水音の録音として整理。正式な噴水名と録音点は外部資料で十分に確認できなかったため、座標は概略です。 / SoundCloud ID: 1850598249 / Duration: 8:03 / Original title: 100 Soundscape Saitama - fountain at old kounuma irrigation canals さいたま音百景-鴻沼用水公園噴水",
-        "tags": [
-          "soundscape",
-          "さいたま音百景",
-          "鴻沼用水",
-          "water",
-          "canal",
-          "history",
-          "fountain"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/1850598249",
-        "photo": "https://i1.sndcdn.com/artworks-lZYGAwUczg9Yc8MD-lJgp6w-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6305,
-          35.8935
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "hokosugi-bridge",
-        "title": "ほこすぎ橋",
-        "place": "さいたま新都心東西連絡路・ほこすぎ橋",
-        "displayName": "Hokosugi Bridge",
-        "description": "さいたま新都心の北側で、鉄道と道路をまたぐ歩行者用の橋「ほこすぎ橋」の音風景です。さいたまスーパーアリーナ方面と氷川参道方面を結ぶ歩行空間で、電車、車、人の移動が上下に重なります。",
-        "note": "リライト注: SoundCloudの「hokosugi bridge」「さいたま新都心、大宮区」を、橋の位置と役割が伝わる説明に整理。座標はOSMの「ほこすぎ橋」を参照しました。 / SoundCloud ID: 1846457223 / Duration: 12:46 / Original title: 100 Soundscape Saitama - hokosugi bridge さいたま音百景-ほこすぎ橋",
-        "tags": [
-          "soundscape",
-          "さいたま音百景",
-          "ほこすぎ橋",
-          "さいたま新都心",
-          "bridge",
-          "railway",
-          "urban"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/1846457223",
-        "photo": "https://i1.sndcdn.com/artworks-B6EpP1LgMlbSYsIy-Wu5A7w-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6316871,
-          35.8965675
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "daienji-shichiri-20260405-nk",
-        "title": "七里・大圓寺",
-        "place": "大圓寺（さいたま市見沼区風渡野）",
-        "displayName": "Daienji / Shichiri",
-        "description": "七里駅に近い見沼区風渡野の寺院、大圓寺での短い録音です。春の境内周辺にある静けさ、住宅地の気配、鳥や風の音を、まち歩きの一地点として切り取っています。",
-        "note": "録音日: 2026-04-05 / 録音者表記: NK / リライト注: SoundCloudの「大圓寺（七里）」を、OSMで確認できる見沼区風渡野の大圓寺として整理。寺名表記は「大圓寺」を採用し、読みは「だいえんじ」としました。 / SoundCloud ID: 2301528179 / Duration: 1:06 / Original title: 大圓寺（七里）20260405_NK",
-        "tags": [
-          "field-recording",
-          "大圓寺",
-          "七里",
-          "temple",
-          "spring",
-          "NK",
-          "Saitama"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528179",
-        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6659723,
-          35.9345845
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "nanasato-station-three-sakura-20260405-nk",
-        "title": "七里駅の三本桜",
-        "place": "七里駅周辺",
-        "displayName": "Nanasato Three Sakura",
-        "description": "七里駅周辺にある三本の桜を対象にした春の録音です。駅前の交通、人の移動、桜の季節の空気感を、短いフィールドレコーディングとしてまとめています。",
-        "note": "録音日: 2026-04-05 / 録音者表記: NK / リライト注: SoundCloudの「七里駅の三本櫻」を一般表記の「三本桜」に整えました。固有地点としての三本桜は公式資料で確認できなかったため、七里駅座標を基準に概略配置しています。 / SoundCloud ID: 2301528182 / Duration: 2:18 / Original title: 七里駅の三本櫻（七里）20260405_NK",
-        "tags": [
-          "field-recording",
-          "七里駅",
-          "三本桜",
-          "sakura",
-          "spring",
-          "NK",
-          "station"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528182",
-        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.6658159,
-          35.9363894
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "id": "komitake-shrine-iwatsuki-20260426-fkd",
-        "title": "岩槻・小御嶽神社",
-        "place": "岩槻区内の小御嶽神社付近",
-        "displayName": "Komitake Shrine / Iwatsuki",
-        "description": "岩槻区内の小御嶽神社付近で録られた春の音風景として整理しました。木々や鳥の声、周辺の生活音が重なり、富士信仰に関わる小さな祈りの場をまち歩きの途中で記録しています。",
-        "note": "録音日: 2026-04-26 / 録音者表記: FKD / リライト注: SoundCloudの「小御嶽神社（岩槻）」を表示用に整理。単独施設としての外部確認が難しく、読みは富士山小御嶽神社の一般的な読みにならい「こみたけ」としました。座標は岩槻区内の概略です。 / SoundCloud ID: 2301528188 / Duration: 3:01 / Original title: 小御嶽神社（岩槻）20260426_FKD",
-        "tags": [
-          "field-recording",
-          "岩槻",
-          "小御嶽神社",
-          "shrine",
-          "spring",
-          "FKD",
-          "Saitama"
-        ],
-        "soundcloudUrl": "https://api.soundcloud.com/tracks/2301528188",
-        "photo": "https://i1.sndcdn.com/artworks-8eXzToRHbeIpguvc-QgOcBQ-large.jpg"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          139.7036,
-          35.9562
         ]
       }
     },

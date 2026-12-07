@@ -311,7 +311,7 @@ python3 scripts/scrape_soundcloud_playlist.py
 
 ```sh
 python3 scripts/scrape_soundcloud_playlist.py \
-  --url "https://soundcloud.com/eeuuggnn/sets/field-recording-club-saitama" \
+  --url "https://soundcloud.com/eeuuggnn/sets/sound-map-frcs" \
   --json public/data/soundcloud-playlist.json \
   --csv public/data/soundcloud-playlist.csv
 ```
