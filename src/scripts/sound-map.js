@@ -11,6 +11,8 @@ const soundState = {
   selectedId: null,
   features: [],
   continuous: false,
+  // SoundCloudプレイヤーが再生中かどうか。前後ボタンで地点を移ったとき、再生を続けるかの判断に使う
+  playing: false,
   widget: null,
 };
 
@@ -47,7 +49,6 @@ const els = {
 
 const mapContainer = document.querySelector("#map");
 const soundMapSection = document.querySelector("#sound-map");
-const soundPanel = document.querySelector(".sound-panel");
 
 
 if (!mapContainer || soundMapSection?.hidden) {
@@ -114,15 +115,15 @@ function buildSoundCloudSrc(soundcloudUrl) {
   }
 
   const encodedUrl = encodeURIComponent(soundcloudUrl);
-  return `https://w.soundcloud.com/player/?url=${encodedUrl}&color=%2324483e&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_artwork=true&show_reposts=false&show_teaser=false&visual=false`;
+  return `https://w.soundcloud.com/player/?url=${encodedUrl}&color=%2324483e&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_artwork=false&show_reposts=false&show_teaser=false&visual=false`;
 }
 
-function updateArtworkFallback() {
-  if (!soundPanel || !els.player) {
-    return;
+// SoundCloud の "-large" は 100px 四方なので、サムネイル用に 500px 版へ差し替える
+function photoUrl(photo) {
+  if (!photo) {
+    return withBase("/assets/img/hero.webp");
   }
-
-  soundPanel.classList.toggle("artwork-fallback", els.player.getBoundingClientRect().width < 440);
+  return photo.replace(/-large\.(jpg|png)$/, "-t500x500.$1");
 }
 
 function updateContinuousButton() {
@@ -202,13 +203,18 @@ function playNextFeature() {
   selectFeature(nextFeature, { autoplay: true, focusMap: true });
 }
 
+// 前後ボタンや地図のクリックで移ったときは、再生中（または連続再生がオン）なら次の地点も再生から始める
+function shouldKeepPlaying() {
+  return soundState.continuous || soundState.playing;
+}
+
 function goToNextFeature() {
   const nextFeature = getNextFeature();
   if (!nextFeature) {
     return;
   }
 
-  selectFeature(nextFeature, { autoplay: soundState.continuous, focusMap: true });
+  selectFeature(nextFeature, { autoplay: shouldKeepPlaying(), focusMap: true });
 }
 
 function goToPrevFeature() {
@@ -217,11 +223,12 @@ function goToPrevFeature() {
     return;
   }
 
-  selectFeature(prevFeature, { autoplay: soundState.continuous, focusMap: true });
+  selectFeature(prevFeature, { autoplay: shouldKeepPlaying(), focusMap: true });
 }
 
 function setupSoundCloudWidget(iframe, shouldAutoplay = false) {
   soundState.widget = null;
+  soundState.playing = false;
 
   if (!window.SC?.Widget) {
     return;
@@ -229,8 +236,26 @@ function setupSoundCloudWidget(iframe, shouldAutoplay = false) {
 
   const widget = window.SC.Widget(iframe);
   soundState.widget = widget;
+  const isCurrent = () => soundState.widget === widget;
+
+  widget.bind(window.SC.Widget.Events.PLAY, () => {
+    if (isCurrent()) {
+      soundState.playing = true;
+    }
+  });
+
+  widget.bind(window.SC.Widget.Events.PAUSE, () => {
+    if (isCurrent()) {
+      soundState.playing = false;
+    }
+  });
 
   widget.bind(window.SC.Widget.Events.FINISH, () => {
+    if (!isCurrent()) {
+      return;
+    }
+
+    soundState.playing = false;
     if (soundState.continuous) {
       playNextFeature();
     }
@@ -252,9 +277,8 @@ function renderPanel(feature, options = {}) {
   els.title.textContent = props.title;
   els.description.textContent = props.description;
   els.note.textContent = props.note;
-  els.photo.src = props.photo || withBase("/assets/img/hero.webp");
+  els.photo.src = photoUrl(props.photo);
   els.photo.alt = `${props.place}の写真`;
-  updateArtworkFallback();
 
   const tags = Array.isArray(props.tags) ? props.tags : JSON.parse(props.tags || "[]");
   els.tags.replaceChildren(
@@ -275,13 +299,12 @@ function renderPanel(feature, options = {}) {
     iframe.src = iframeSrc;
     els.player.className = "";
     els.player.replaceChildren(iframe);
-    updateArtworkFallback();
     setupSoundCloudWidget(iframe, options.autoplay);
   } else {
     soundState.widget = null;
+    soundState.playing = false;
     els.player.className = "player-placeholder";
     els.player.innerHTML = "<p>SoundCloud URLを設定すると、ここにプレイヤーが表示されます。</p>";
-    updateArtworkFallback();
   }
 
   highlightSelected(props.id);
@@ -322,13 +345,6 @@ if (els.nextButton) {
 if (els.prevButton) {
   updateNavigationControls();
   els.prevButton.addEventListener("click", goToPrevFeature);
-}
-
-if (window.ResizeObserver && els.player) {
-  const playerResizeObserver = new ResizeObserver(updateArtworkFallback);
-  playerResizeObserver.observe(els.player);
-} else {
-  window.addEventListener("resize", updateArtworkFallback);
 }
 
 let soundsPromise = null;
@@ -392,14 +408,40 @@ function addSoundLayers(geojson) {
   }
 }
 
+// 初期表示は、地点が集まっている範囲に合わせる。遠く離れた地点（宮代町・東京など）まで
+// 含めると広域図になってしまうため、地点の中央値から一定距離内の地点だけで範囲を決める。
+// 離れた地点へは、前後ボタンや地図の縮小で移動できる。
+const CORE_RADIUS_KM = 10;
+
+function distanceKm([lng1, lat1], [lng2, lat2]) {
+  const kmPerDegree = 111.32;
+  const dx = (lng2 - lng1) * kmPerDegree * Math.cos(((lat1 + lat2) / 2) * (Math.PI / 180));
+  const dy = (lat2 - lat1) * kmPerDegree;
+  return Math.hypot(dx, dy);
+}
+
+function getCoreFeatures(features) {
+  const median = (values) => {
+    const sorted = [...values].sort((a, b) => a - b);
+    return sorted[Math.floor(sorted.length / 2)];
+  };
+  const center = [
+    median(features.map((feature) => feature.geometry.coordinates[0])),
+    median(features.map((feature) => feature.geometry.coordinates[1])),
+  ];
+  const core = features.filter((feature) => distanceKm(center, feature.geometry.coordinates) <= CORE_RADIUS_KM);
+  return core.length >= 2 ? core : features;
+}
+
 function fitToSounds(geojson) {
   if (geojson.features.length < 2) {
     return;
   }
 
-  const bounds = geojson.features.reduce((box, feature) => {
+  const features = getCoreFeatures(geojson.features);
+  const bounds = features.reduce((box, feature) => {
     return box.extend(feature.geometry.coordinates);
-  }, new maplibregl.LngLatBounds(geojson.features[0].geometry.coordinates, geojson.features[0].geometry.coordinates));
+  }, new maplibregl.LngLatBounds(features[0].geometry.coordinates, features[0].geometry.coordinates));
 
   map.fitBounds(bounds, {
     padding: { top: 80, right: 80, bottom: 80, left: 80 },
@@ -419,7 +461,7 @@ function bindMapInteractions() {
 
   map.on("click", "sound-points", (event) => {
     const feature = event.features[0];
-    selectFeature(feature, { autoplay: soundState.continuous, focusMap: true });
+    selectFeature(feature, { autoplay: shouldKeepPlaying(), focusMap: true });
   });
 }
 
